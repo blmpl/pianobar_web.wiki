@@ -1,1 +1,0 @@
-[[https://github.com/blmpl/blob/blob/master/pianobar_web/Screenshot01.png]]
